@@ -1,0 +1,9 @@
+
+
+
+Estrutura de pastas profissional
+Caminhos relativos com pathlib
+Leitura dos 4 CSVs com pd.read_csv()
+Encoding correto
+Função reutilizável com return múltiplo
+Bloco de teste com if __name__ == "__main__"
