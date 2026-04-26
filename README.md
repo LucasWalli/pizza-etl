@@ -24,6 +24,8 @@ Este projeto tem como objetivo realizar uma análise de vendas de uma pizzaria u
 │   │   ├── load.py
 │   │   └── transform.py
 |   ├── notebooks
+|   ├── BI
+|   │   └──analise.pbix
 │   ├── README.md
 │   └── requirements.txt
 ```
@@ -35,6 +37,7 @@ Este projeto tem como objetivo realizar uma análise de vendas de uma pizzaria u
 3. Instale as dependências do projeto utilizando o comando `pip install -r requirements.txt`
 4. Rode o script de  `python etl/load.py`, ele já irá chamar as funções de extract e transform, processando os dados brutos e gerando os dados processados.
 5. Os dados processados estarão disponíveis na pasta `data/processed`
+6. Abra o arquivo `BI/analise.pbix` no Power BI desktop. Atualiza a fonte de dados apontando para o arquivo `data/processed/pizza_sales_processed.csv` gerado no passo anterior, e explote os insights encontrados na análise de vendas da pizzaria. 
 
 # insights encontrados 
 
