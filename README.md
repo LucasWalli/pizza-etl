@@ -7,8 +7,8 @@ Este projeto tem como objetivo realizar uma análise de vendas de uma pizzaria u
 # Tecnologias utilizadas
 
 - Python
-- pandas
-- pathlib
+- Pandas
+- Pathlib
 - Power BI
 
 
